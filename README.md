@@ -2,6 +2,9 @@
 
 Artefatos de qualidade do projeto **WebCom** (https://automationexercise.com/), referentes à atividade *Projeto para Conclusão do Módulo — Parte II*.
 
+Repositório: https://github.com/IgorLohan/webcom-qa  
+Convite de colaboração enviado para `faellima`.
+
 ## Conteúdo
 
 | Caminho | Descrição |
