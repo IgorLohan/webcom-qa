@@ -1,0 +1,16 @@
+{
+  "name": "webcom-qa",
+  "version": "1.0.0",
+  "description": "Artefatos de QA do projeto WebCom - UNIPÊ Teste de Software para Sistemas Web",
+  "private": true,
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "test": "cypress run",
+    "test:e2e": "cypress run --spec cypress/e2e/0*.cy.js",
+    "test:api": "cypress run --spec cypress/e2e/05-api.cy.js"
+  },
+  "devDependencies": {
+    "cypress": "^16.6.0"
+  }
+}
